@@ -1,0 +1,10 @@
+# py -3.11 -m venv venv
+# .\venv\Scripts\activate
+# python -m pip install -r requirements.txt
+
+opencv-python
+requests
+ultralytics
+transformers
+Pillow
+torch
